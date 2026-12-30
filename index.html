@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07121c">
+  <title>NEON COAST 2</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="game"></div>
+  <div class="top-brand"><span class="brand-mark">NC</span><div><strong>NEON COAST <i>2</i></strong><small>OPEN WORLD • COASTAL DISTRICT</small></div></div>
+  <div class="top-right"><span class="live-dot"></span> FREE ROAM <span id="clock">08:30</span></div>
+  <div class="mission"><small>LOS SANTOS COUNTY</small><strong>WELCOME TO THE COAST</strong><span>Explore the city. Your story starts here.</span></div>
+  <div class="bottom-left"><div class="control-hint"><b>W A S D</b> MOVE <span>•</span> <b>SHIFT</b> SPRINT <span>•</span> CLICK LOOK</div><div id="status">CLICK ANYWHERE TO ENTER</div></div>
+  <div class="map-wrap"><canvas id="minimap" width="180" height="180"></canvas><div class="map-label">COASTAL DISTRICT</div></div>
+  <div id="crosshair"></div>
+  <div id="loading"><div class="loader-logo">NEON COAST <em>2</em></div><div class="loader-bar"><span></span></div><small>BUILDING YOUR WORLD</small></div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
